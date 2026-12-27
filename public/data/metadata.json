@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-26T20:08:29.609Z",
-  "activeCount": 17001,
-  "debrisCount": 2682,
-  "recordCount": 19683,
+  "updatedAt": "2026-12-27T05:47:58.001Z",
+  "activeCount": 16998,
+  "debrisCount": 2684,
+  "recordCount": 19682,
   "source": "CelesTrak NORAD GP active + three principal debris clouds",
   "debrisGroups": [
     "fengyun-1c-debris",
